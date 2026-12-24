@@ -1,0 +1,302 @@
+[
+  {
+    "title": "Repair repository validation script",
+    "path": "scripts/validate_repo.sh",
+    "criteria": "bash -n succeeds; remove stray Markdown fences and verify Python import-check indentation.",
+    "label": "bug"
+  },
+  {
+    "title": "Validate unknown edge endpoints",
+    "path": "core/execution_engine.py",
+    "criteria": "Reject edges referencing missing nodes with a descriptive validation error.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Reject duplicate node IDs",
+    "path": "core/execution_engine.py",
+    "criteria": "Return a clear validation error before execution.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test cyclic graphs",
+    "path": "core/execution_engine.py",
+    "criteria": "Cover self-loops and disconnected cycles.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test parallel execution levels",
+    "path": "core/execution_engine.py",
+    "criteria": "Verify independent nodes share a level and dependent nodes run later.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test retry exhaustion",
+    "path": "core/execution_engine.py",
+    "criteria": "Verify terminal failure after configured attempts.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test cancellation behavior",
+    "path": "core/execution_engine.py",
+    "criteria": "Verify cancellation does not leave a run indefinitely active.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test private IPv4 destinations",
+    "path": "core/ssrf_guard.py",
+    "criteria": "Verify loopback and private ranges are rejected.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test IPv6 destination validation",
+    "path": "core/ssrf_guard.py",
+    "criteria": "Cover loopback and unique-local addresses.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test redirect safety",
+    "path": "core/ssrf_guard.py",
+    "criteria": "Verify redirects to blocked destinations cannot bypass validation.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test sandbox timeouts",
+    "path": "core/sandbox.py",
+    "criteria": "Verify runaway code terminates within configured limits.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test sandbox network isolation",
+    "path": "core/sandbox.py",
+    "criteria": "Verify sandboxed code cannot open outbound connections.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add Github integration contract tests",
+    "path": "integrations/github/handler.py",
+    "criteria": "Mock provider HTTP calls; cover successful response, authentication failure and rate limiting.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add Slack integration contract tests",
+    "path": "integrations/slack/handler.py",
+    "criteria": "Mock provider HTTP calls; cover successful response, authentication failure and rate limiting.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add Telegram integration contract tests",
+    "path": "integrations/telegram/handler.py",
+    "criteria": "Mock provider HTTP calls; cover successful response, authentication failure and rate limiting.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add Whatsapp integration contract tests",
+    "path": "integrations/whatsapp/handler.py",
+    "criteria": "Mock provider HTTP calls; cover successful response, authentication failure and rate limiting.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add Airtable integration contract tests",
+    "path": "integrations/airtable/handler.py",
+    "criteria": "Mock provider HTTP calls; cover successful response, authentication failure and rate limiting.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add Notion integration contract tests",
+    "path": "integrations/notion/handler.py",
+    "criteria": "Mock provider HTTP calls; cover successful response, authentication failure and rate limiting.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add Discord integration contract tests",
+    "path": "integrations/discord/handler.py",
+    "criteria": "Mock provider HTTP calls; cover successful response, authentication failure and rate limiting.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add Hubspot integration contract tests",
+    "path": "integrations/hubspot/handler.py",
+    "criteria": "Mock provider HTTP calls; cover successful response, authentication failure and rate limiting.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add Google Gmail integration tests",
+    "path": "integrations/google/gmail.py",
+    "criteria": "Mock provider calls and cover success and expired credentials.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add Google Drive integration tests",
+    "path": "integrations/google/drive.py",
+    "criteria": "Mock provider calls and cover success and expired credentials.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add Google Calendar integration tests",
+    "path": "integrations/google/calendar.py",
+    "criteria": "Mock provider calls and cover success and expired credentials.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add Google Sheets integration tests",
+    "path": "integrations/google/sheets.py",
+    "criteria": "Mock provider calls and cover success and expired credentials.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test workflow ownership boundaries",
+    "path": "api/routes/workflows.py",
+    "criteria": "Verify users cannot access another user\u2019s workflow.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test malformed workflow payloads",
+    "path": "api/routes/workflows.py",
+    "criteria": "Verify invalid requests receive clear client errors.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test execution history pagination",
+    "path": "api/routes/executions.py",
+    "criteria": "Cover empty results and page boundaries.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test execution access controls",
+    "path": "api/routes/executions.py",
+    "criteria": "Verify cross-user execution access is denied.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test malformed webhook requests",
+    "path": "api/routes/webhooks.py",
+    "criteria": "Cover invalid payloads and unsupported methods.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test invalid schedule expressions",
+    "path": "api/routes/schedules.py",
+    "criteria": "Reject invalid expressions with a client error.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test credential response redaction",
+    "path": "api/routes/credentials.py",
+    "criteria": "Verify secrets are never returned in listing responses.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Improve keyboard navigation in workflow editor",
+    "path": "frontend/src/components/canvas/WorkflowEditor.tsx",
+    "criteria": "Provide accessible focus and keyboard controls.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add workflow editor empty-state guidance",
+    "path": "frontend/src/components/canvas/WorkflowEditor.tsx",
+    "criteria": "Show useful instructions for a new workflow.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test unsaved workflow changes",
+    "path": "frontend/src/components/canvas/WorkflowEditor.tsx",
+    "criteria": "Cover editing and navigation with unsaved changes.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test node picker search",
+    "path": "frontend/src/components/panels/NodePicker.tsx",
+    "criteria": "Cover matching, no results and keyboard selection.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Improve node configuration validation feedback",
+    "path": "frontend/src/components/panels/NodePanel.tsx",
+    "criteria": "Show actionable messages for invalid configuration.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Improve execution history loading and error states",
+    "path": "frontend/src/components/pages/ExecutionsPage.tsx",
+    "criteria": "Show loading, empty and recoverable error states.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Improve credential form accessibility",
+    "path": "frontend/src/components/pages/CredentialsPage.tsx",
+    "criteria": "Associate labels and errors with fields.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test authentication form validation",
+    "path": "frontend/src/components/LoginPage.tsx",
+    "criteria": "Cover missing fields and failed login feedback.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Improve workflow list empty state",
+    "path": "frontend/src/components/WorkflowList.tsx",
+    "criteria": "Provide a clear create-workflow action.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test API client error handling",
+    "path": "frontend/src/api/client.ts",
+    "criteria": "Cover network failures and unauthorized responses.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test dead-letter queue behavior",
+    "path": "core/dlq.py",
+    "criteria": "Cover failed job storage and retry handling.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test workflow version restoration",
+    "path": "core/versioning.py",
+    "criteria": "Verify restoring a version preserves expected workflow data.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Test audit event redaction",
+    "path": "core/audit.py",
+    "criteria": "Verify sensitive fields are excluded from audit records.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Document telemetry configuration",
+    "path": "core/telemetry.py",
+    "criteria": "Explain configuration and local verification steps.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Document deployment health checks",
+    "path": "docker-compose.yml",
+    "criteria": "Describe how to verify service readiness and troubleshoot startup.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Document local development setup",
+    "path": "README.md",
+    "criteria": "Provide reproducible setup and smoke-test commands.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Document workflow examples",
+    "path": "README.md",
+    "criteria": "Provide a minimal workflow example and expected output.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Document testing and review expectations",
+    "path": "CONTRIBUTING.md",
+    "criteria": "Explain test commands and PR review criteria.",
+    "label": "enhancement"
+  },
+  {
+    "title": "Add frontend automated test command",
+    "path": "frontend/package.json",
+    "criteria": "Choose a test runner and demonstrate a passing component test.",
+    "label": "enhancement"
+  }
+]
