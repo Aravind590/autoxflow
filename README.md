@@ -440,7 +440,3 @@ The added enterprise features are:
 * ✅ CI/CD
 * ✅ Kubernetes
 * ✅ Marketplace
-
-## Contribution backlog
-
-See [50 proposed contribution tasks](docs/CONTRIBUTION_BACKLOG.md). Existing integrations and features may be partially implemented; the roadmap is not a verification report.
