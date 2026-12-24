@@ -141,6 +141,25 @@ Inspired by platforms like n8n, Temporal, Airflow, and Zapier, AutoXFlow combine
 
 ---
 
+
+
+
+## 👥 Contributors
+
+Thanks to everyone who has contributed to AutoXFlow!
+
+<a href="https://github.com/manish08k/autoxflow/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=manish08k/autoxflow" />
+</a>
+
+[View all contributors](https://github.com/manish08k/autoxflow/graphs/contributors)
+
+
+
+
+
+
+
 ## 🏗️ Architecture
 
 ```text
