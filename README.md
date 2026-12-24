@@ -46,6 +46,7 @@ Build, automate, monitor, and scale workflows with a powerful visual builder, di
 
 ---
 
+
 ## 📖 Overview
 
 AutoXFlow is a modern workflow orchestration platform that enables teams to design, deploy, execute, monitor, and scale automation workflows visually.
@@ -53,6 +54,27 @@ AutoXFlow is a modern workflow orchestration platform that enables teams to desi
 Inspired by platforms like n8n, Temporal, Airflow, and Zapier, AutoXFlow combines visual workflow design, enterprise governance, observability, and cloud-native scalability into a single platform.
 
 ---
+
+
+
+
+
+
+## 👥 Contributors
+
+Thanks to everyone who has contributed to AutoXFlow!
+
+<a href="https://github.com/manish08k/autoxflow/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=manish08k/autoxflow" />
+</a>
+
+[View all contributors](https://github.com/manish08k/autoxflow/graphs/contributors)
+
+
+
+
+
+
 
 ## ✨ Core Features
 
