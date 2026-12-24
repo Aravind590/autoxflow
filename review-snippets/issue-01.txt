@@ -1,0 +1,9 @@
+# 1. Conditional branch routing
+
+def should_follow_edge(edge, output):
+    label = edge.get("label")
+
+    if label in {"true", "false"}:
+        return label == output.get("branch")
+
+    return True
