@@ -15,7 +15,7 @@ find . -maxdepth 3 -print | tee -a "$LOG"
 fi
 
 echo -e "\n==== Find literal-brace dirs ====" | tee -a "$LOG"
-find . -type d ( -name '*{*' -o -name '*}*' ) -print | tee -a "$LOG" || true
+find . -type d \( -name '*{*' -o -name '*}*' \) -print | tee -a "" || true
 
 echo -e "\n==== PYTHON: compileall ====" | tee -a "$LOG"
 python3 -m compileall -q . 2>&1 | tee -a "$LOG" || true
