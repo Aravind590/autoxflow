@@ -1,0 +1,13 @@
+# 16. Correct switch subject
+
+if _eval_condition(
+    {**case, "field": "__subject__"},
+    {"__subject__": subject}
+):
+    return {
+        **input_data,
+        "branch": f"case_{idx}",
+        "matched_case": case.get(
+            "label", f"case_{idx}"
+        )
+    }
