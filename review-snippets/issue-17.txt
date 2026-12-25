@@ -1,0 +1,6 @@
+# 17. Reject unknown operators
+
+Replace the final return True in _eval_condition():
+raise ValueError(
+    f"Unsupported condition operator: {operator}"
+)
